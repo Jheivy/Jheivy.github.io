@@ -70,16 +70,18 @@ Salamanca, España\quad
 
 % ---------- perfil ----------
 \sectionhead{Perfil}
-Científico de datos con formación en Física y experiencia llevando el machine learning desde la definición del problema hasta servicios probados: modelos de churn y supervivencia, recomendación y learning to rank, calidad del dato a gran escala y agentes con LLM que usan herramientas. Me importan una evaluación rigurosa y revisar los datos antes de confiar en un modelo. Terminando el Máster en Ciencia de Datos, a falta del TFM.
+Científico de datos con formación en Física y un enfoque práctico: uso el machine learning, los agentes y la ingeniería de datos para resolver problemas reales con impacto en la industria. He llevado modelos de churn, sistemas de recomendación y agentes con LLM desde la definición del problema y la calidad del dato hasta servicios probados, evaluados siempre frente a una referencia sencilla. Terminando el Máster en Ciencia de Datos y buscando seguir construyendo productos con modelos de lenguaje y sistemas agénticos.
+
 
 % ---------- experiencia ----------
 \sectionhead{Experiencia}
-\entry{AI Researcher \& Developer}{ago 2026 -- feb 2027}{Whizdom.ai, IA para iGaming, equipo de datos de 3 personas}{En remoto, Chipre}
+\entry{AI Researcher \& Developer}{ago 2026 -- feb 2027}{Whizdom.ai}{En remoto, Chipre}
 \begin{itemize}[itemsep=2pt]
-  \item \lead{Predicción de churn:} sustituí una regla de recencia por modelos LightGBM y Cox calibrados (backtest de 11 meses). AUC +0,10 a 0,12 sobre la recencia y de 3 a 7 veces más ingreso en riesgo con los mismos contactos.
-  \item \lead{Búsqueda personalizada de juegos:} modelo de learning to rank (LightGBM) reentrenado cada semana en Airflow. Su top 5 recoge entre 1,8 y 2,3 veces el gasto de la semana siguiente que la popularidad, sin enviar datos de jugadores al buscador.
-  \item \lead{Búsqueda agéntica con Claude:} agente con herramientas tipadas, router de juego responsable y controles contra juegos inventados. Unas 6 veces la precisión del RAG anterior en 210 tareas y un 47\,\% menos de tokens.
-  \item \lead{Calidad del dato y catálogo:} audité todos los registros del data lake con Great Expectations y encontré apuestas contadas dos veces y mensajes de Kafka perdidos; con dos compañeros, construí un catálogo de más de 20.000 juegos que cubre el 98\,\% de los ingresos.
+  \item \lead{Predicción de churn:} Mejoré la predicción de churn en AUCROC +0,10 a 0,12, aumentando la captación de jugadores de alto valor.
+  \item  \lead{Calidad del dato y catálogo:} Detecté y solucioné problemas en datos de producción y participé en la creación y construcción de un catálogo de datos para el equipo.
+  \item \lead{Búsqueda personalizada de juegos:} Mejoré el sistema de recomendaciones personales entre 1,8 y 2,3 veces, proponiendo arquitecturas para cumplir el RGPD.
+  \item \lead{Búsqueda agéntica:} Agente con herramientas tipadas, router de juego responsable y controles contra juegos inventados. Unas 6 veces la precisión del modelo anterior y un 47\,\% menos de tokens.
+
 \end{itemize}
 \vspace{6pt}
 \entry{Prácticas en ciencia de datos}{jul -- ago 2024}{AIR Institute}{España}
@@ -89,7 +91,7 @@ Científico de datos con formación en Física y experiencia llevando el machine
 
 % ---------- formación ----------
 \sectionhead{Formación}
-\edu{Máster en Ciencia de Datos}{Universidad de Valencia, 8,86/10, TFM en curso}{sept 2025 -- actualidad}
+\edu{Máster en Ciencia de Datos}{Universidad de Valencia}{sept 2025 -- actualidad}
 \edu{Grado en Física}{Universidad de Salamanca}{sept 2021 -- jul 2025}
 
 % ---------- proyectos ----------
@@ -106,10 +108,13 @@ Científico de datos con formación en Física y experiencia llevando el machine
 
 % ---------- herramientas ----------
 \sectionhead{Herramientas}
-\skill{Programación}{Python, SQL, R}
-\skill{Modelado}{LightGBM, scikit-learn, supervivencia, learning to rank, SHAP, Optuna, PyTorch}
-\skill{Agentes}{Claude Code, Codex}
-\skill{Datos y MLOps}{DuckDB, ClickHouse, Great Expectations, Airflow, MLflow, FastAPI, Docker, AWS, Vespa}
+\skill{Lenguajes}{Python, SQL, R}
+\skill{Machine learning}{scikit-learn, LightGBM, XGBoost, PyTorch, TensorFlow, SHAP, Optuna}
+\skill{Métodos}{análisis de supervivencia, learning to rank, inferencia causal, validación temporal}
+\skill{LLMs y agentes}{Claude API, LangChain, Hugging Face, Claude Code, Codex}
+\skill{Datos}{pandas, DuckDB, ClickHouse, AWS (S3, DynamoDB), Great Expectations}
+\skill{MLOps}{Airflow, MLflow, FastAPI, Docker, Terraform, Vespa}
+\skill{Desarrollo}{Git y GitHub, pytest, uv, Make, Linux}
 \skill{Idiomas}{Español (nativo), inglés (B1+, certificado oficial)}
 
 \end{document}

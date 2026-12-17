@@ -70,16 +70,16 @@ Salamanca, Spain\quad
 
 % ---------- profile ----------
 \sectionhead{Profile}
-Data scientist with a Physics background and hands-on experience taking machine learning from the problem definition to tested services: churn and survival models, recommendation and learning to rank, data quality at scale and LLM agents with tool use. I care about sound evaluation and about checking the data before trusting a model. Finishing an MSc in Data Science, with only the thesis left.
+Data scientist with a Physics background and a practical approach: I use machine learning, agents and data engineering to solve real problems with impact in industry. I have taken churn models, recommendation systems and LLM agents from the problem definition and data quality to tested services, always evaluated against a simple baseline. Finishing an MSc in Data Science and looking to keep building products with language models and agentic systems.
 
 % ---------- experience ----------
 \sectionhead{Experience}
-\entry{AI Researcher \& Developer}{Aug 2026 -- Feb 2027}{Whizdom.ai, AI for iGaming, 3-person data team}{Remote, Cyprus}
+\entry{AI Researcher \& Developer}{Aug 2026 -- Feb 2027}{Whizdom.ai}{Remote, Cyprus}
 \begin{itemize}[itemsep=2pt]
-  \item \lead{Churn prediction:} replaced a recency-based rule with calibrated LightGBM and Cox models (11-month backtest). +0.10 to 0.12 AUC over recency; the same contacts reach 3 to 7 times more revenue at risk.
-  \item \lead{Personalised game search:} learning-to-rank model (LightGBM) retrained weekly in Airflow. Its top 5 captures 1.8 to 2.3 times the next-week spend of popularity ranking, with no player data sent to the search engine.
-  \item \lead{Agentic search with Claude:} agent with typed tools, a responsible gambling router and checks against invented games. About 6 times the accuracy of the previous RAG search on 210 graded tasks, with 47\% fewer tokens.
-  \item \lead{Data quality and catalogue:} audited every data lake record with Great Expectations and found double-counted bets and lost Kafka messages; with two colleagues, built a 20,000+ game catalogue covering 98\% of revenue.
+  \item \lead{Churn prediction:} improved churn prediction by +0.10 to 0.12 AUC-ROC, increasing the capture of high-value players.
+  \item \lead{Data quality and catalogue:} detected and fixed issues in production data and took part in designing and building a data catalogue for the team.
+  \item \lead{Personalised game search:} improved the personalised recommendation system by 1.8 to 2.3 times, proposing architectures that comply with GDPR.
+  \item \lead{Agentic search:} agent with typed tools, a responsible gambling router and checks against invented games. About 6 times the accuracy of the previous model and 47\% fewer tokens.
 \end{itemize}
 \vspace{6pt}
 \entry{Data Science Intern}{Jul -- Aug 2024}{AIR Institute}{Spain}
@@ -89,7 +89,7 @@ Data scientist with a Physics background and hands-on experience taking machine 
 
 % ---------- education ----------
 \sectionhead{Education}
-\edu{MSc in Data Science}{University of Valencia, GPA 8.86/10, thesis in progress}{Sep 2025 -- present}
+\edu{MSc in Data Science}{University of Valencia}{Sep 2025 -- present}
 \edu{BSc in Physics}{University of Salamanca}{Sep 2021 -- Jul 2025}
 
 % ---------- projects ----------
@@ -107,9 +107,12 @@ Data scientist with a Physics background and hands-on experience taking machine 
 % ---------- skills ----------
 \sectionhead{Skills}
 \skill{Programming}{Python, SQL, R}
-\skill{Modelling}{LightGBM, scikit-learn, survival analysis, learning to rank, SHAP, Optuna, PyTorch}
-\skill{Agents}{Claude Code, Codex}
-\skill{Data and MLOps}{DuckDB, ClickHouse, Great Expectations, Airflow, MLflow, FastAPI, Docker, AWS, Vespa}
+\skill{Machine learning}{scikit-learn, LightGBM, XGBoost, PyTorch, TensorFlow, SHAP, Optuna}
+\skill{Methods}{survival analysis, learning to rank, causal inference, temporal validation}
+\skill{LLMs and agents}{Claude API, LangChain, Hugging Face, Claude Code, Codex}
+\skill{Data}{pandas, DuckDB, ClickHouse, AWS (S3, DynamoDB), Great Expectations}
+\skill{MLOps}{Airflow, MLflow, FastAPI, Docker, Terraform, Vespa}
+\skill{Development}{Git and GitHub, pytest, uv, Make, Linux}
 \skill{Languages}{Spanish (native), English (B1+, official certificate)}
 
 \end{document}
