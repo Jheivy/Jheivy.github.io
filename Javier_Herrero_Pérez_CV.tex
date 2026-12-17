@@ -70,17 +70,16 @@ Salamanca, Spain\quad
 
 % ---------- profile ----------
 \sectionhead{Profile}
-Data scientist who takes models from the problem definition to tested scoring services and pipelines: churn and survival modelling, learning to rank and LLM agents. I audit the data before trusting any model. Physics graduate, finishing an MSc in Data Science.
+Data scientist with a Physics background and hands-on experience taking machine learning from the problem definition to tested services: churn and survival models, recommendation and learning to rank, data quality at scale and LLM agents with tool use. I care about sound evaluation and about checking the data before trusting a model. Finishing an MSc in Data Science, with only the thesis left.
 
 % ---------- experience ----------
 \sectionhead{Experience}
-\entry{AI Researcher \& Developer}{Aug 2026 -- present}{Whizdom.ai, AI for iGaming}{Remote, Cyprus}
+\entry{AI Researcher \& Developer}{Aug 2026 -- Feb 2027}{Whizdom.ai, AI for iGaming, 3-person data team}{Remote, Cyprus}
 \begin{itemize}[itemsep=2pt]
-  \item \lead{Churn prediction.} Churn risk was ranked with a fixed rule driven mostly by recency. I defined churn as 60 days without activity using survival curves, built leakage-tested features and calibrated LightGBM and Cox models served through a FastAPI scoring API, and validated them in an 11-month rolling backtest on five brands. AUC 0.10 to 0.12 above recency in every brand and higher in all 55 brand-months; the same 1,000 monthly contacts reach 3 to 7 times more revenue at risk than a recency list.
-  \item \lead{Personalised game search.} Every player saw the same games, ranked by last week's bets. I built a LightGBM learning-to-rank model with daily scoring and weekly retraining in Airflow; a new model only replaces the current one if it passes quality checks fixed in advance, with rollback. Its top 5 captures 1.8 to 2.3 times the next-week spend that popularity ranking does, and no player identifier reaches the search engine (GDPR).
-  \item \lead{Agentic search with Claude.} The existing RAG search matched keywords and could not filter. I built an agent that picks typed tools while code runs the queries, a router that answers questions on minors and responsible gambling without the model, and a check that drops any game no tool returned. On 210 tasks graded by code against criteria fixed in advance, it reached about 6 times the RAG's accuracy, and moving personal answers into code cut tokens per task by 47\%. No player data leaked in 192 simulated conversations.
-  \item \lead{Data quality.} To trust the models, I validated every record in the data lake with 30 Great Expectations suites and reconciled counts across ingestion layers. I found double-counted bets, duplicated and lost Kafka messages and inconsistent player signals, reported them to the data team and rebuilt the affected features from daily activity.
-  \item \lead{Game catalogue.} Many games lacked theme, RTP or volatility data. With two colleagues, I unified 20,000+ games from public and internal sources into a 34-table relational model that keeps the source of every value, starting with the games behind 99\% of revenue; game pages now cover 98\% of it.
+  \item \lead{Churn prediction:} replaced a recency-based rule with calibrated LightGBM and Cox models (11-month backtest). +0.10 to 0.12 AUC over recency; the same contacts reach 3 to 7 times more revenue at risk.
+  \item \lead{Personalised game search:} learning-to-rank model (LightGBM) retrained weekly in Airflow. Its top 5 captures 1.8 to 2.3 times the next-week spend of popularity ranking, with no player data sent to the search engine.
+  \item \lead{Agentic search with Claude:} agent with typed tools, a responsible gambling router and checks against invented games. About 6 times the accuracy of the previous RAG search on 210 graded tasks, with 47\% fewer tokens.
+  \item \lead{Data quality and catalogue:} audited every data lake record with Great Expectations and found double-counted bets and lost Kafka messages; with two colleagues, built a 20,000+ game catalogue covering 98\% of revenue.
 \end{itemize}
 \vspace{6pt}
 \entry{Data Science Intern}{Jul -- Aug 2024}{AIR Institute}{Spain}
@@ -101,13 +100,16 @@ Data scientist who takes models from the problem definition to tested scoring se
 \project{CalorIA: calories from a photo}{https://github.com/hepejav/CalorIA}{Mar 2026, team of 2}
   {A vision language model (Qwen2-VL) identifies foods and portions in a meal photo; nutrients come from the USDA database.}
   {Python, Hugging Face}
+\project{Does job training raise earnings?}{https://github.com/hepejav/An-lisis-de-los-datos-de-Lalonde-1986-y-Dehejia-y-Wahba-1999-}{Feb 2026}
+  {Causal analysis of the Lalonde data: propensity scores and trimming to restore overlap, then adjusted regression. Estimated effect of about +2,200 USD on 1978 earnings.}
+  {R, causal inference}
 
 % ---------- skills ----------
 \sectionhead{Skills}
-\skill{Programming}{Python, SQL, R, Java}
+\skill{Programming}{Python, SQL, R}
 \skill{Modelling}{LightGBM, scikit-learn, survival analysis, learning to rank, SHAP, Optuna, PyTorch}
-\skill{LLMs}{Claude API (tool use, agents), LangChain, Hugging Face}
+\skill{Agents}{Claude Code, Codex}
 \skill{Data and MLOps}{DuckDB, ClickHouse, Great Expectations, Airflow, MLflow, FastAPI, Docker, AWS, Vespa}
-\skill{Languages}{Spanish (native), English (B1+, working proficiency)}
+\skill{Languages}{Spanish (native), English (B1+, official certificate)}
 
 \end{document}

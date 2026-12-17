@@ -70,17 +70,16 @@ Salamanca, España\quad
 
 % ---------- perfil ----------
 \sectionhead{Perfil}
-Científico de datos que lleva modelos de la definición del problema a servicios probados: churn, learning to rank y agentes con LLM. Audito los datos antes de confiar en un modelo. Graduado en Física, terminando el Máster.
+Científico de datos con formación en Física y experiencia llevando el machine learning desde la definición del problema hasta servicios probados: modelos de churn y supervivencia, recomendación y learning to rank, calidad del dato a gran escala y agentes con LLM que usan herramientas. Me importan una evaluación rigurosa y revisar los datos antes de confiar en un modelo. Terminando el Máster en Ciencia de Datos, a falta del TFM.
 
 % ---------- experiencia ----------
 \sectionhead{Experiencia}
-\entry{AI Researcher \& Developer}{ago 2026 -- actualidad}{Whizdom.ai, IA para iGaming}{En remoto, Chipre}
-\begin{itemize}[itemsep=1pt]
-  \item \lead{Predicción de churn.} El riesgo se ordenaba con una regla fija basada sobre todo en la recencia. Definí el churn como 60 días sin actividad a partir de curvas de supervivencia, construí variables sin fugas de información y modelos LightGBM y Cox calibrados, servidos con una API en FastAPI y validados con un backtest de 11 meses en cinco marcas. AUC 0,10 a 0,12 puntos sobre la recencia en cada marca y mejor en todos los meses; con los mismos 1.000 contactos al mes se alcanza de 3 a 7 veces más ingreso en riesgo que la recencia.
-  \item \lead{Búsqueda personalizada de juegos.} Todos los jugadores veían los mismos juegos, ordenados por las apuestas de la última semana. Construí un modelo de learning to rank con LightGBM, con puntuación diaria y reentrenamiento semanal en Airflow; un modelo nuevo solo sustituye al actual si supera controles fijados de antemano, con reversión. Su top 5 recoge entre 1,8 y 2,3 veces el gasto de la semana siguiente que la popularidad, y ningún identificador de jugador llega al buscador (RGPD).
-  \item \lead{Búsqueda agéntica con Claude.} La búsqueda RAG anterior buscaba por palabras clave y no podía filtrar. Construí un agente que elige herramientas tipadas mientras el código lanza las consultas, un router que responde sin el modelo a preguntas sobre menores y juego responsable, y un control que descarta los juegos que no devuelve ninguna herramienta. En 210 tareas calificadas por código con criterios fijados de antemano, alcanzó unas 6 veces la precisión del RAG, y pasar las respuestas personales al código redujo un 47\,\% los tokens por tarea. Ningún dato de jugador se filtró en 192 conversaciones simuladas.
-  \item \lead{Calidad del dato.} Para confiar en los modelos, validé todos los registros del data lake con 30 suites de Great Expectations y cuadré los conteos entre capas. Encontré apuestas contadas dos veces, mensajes de Kafka duplicados y perdidos y señales incoherentes; avisé al equipo de datos y recalculé las variables afectadas.
-  \item \lead{Catálogo de juegos.} A muchos juegos les faltaban tema, RTP o volatilidad. Con dos compañeros, unifiqué más de 20.000 juegos de fuentes públicas e internas en un modelo relacional de 34 tablas que conserva la fuente de cada valor, priorizando los que suman el 99\,\% de los ingresos; las páginas de juego cubren el 98\,\%.
+\entry{AI Researcher \& Developer}{ago 2026 -- feb 2027}{Whizdom.ai, IA para iGaming, equipo de datos de 3 personas}{En remoto, Chipre}
+\begin{itemize}[itemsep=2pt]
+  \item \lead{Predicción de churn:} sustituí una regla de recencia por modelos LightGBM y Cox calibrados (backtest de 11 meses). AUC +0,10 a 0,12 sobre la recencia y de 3 a 7 veces más ingreso en riesgo con los mismos contactos.
+  \item \lead{Búsqueda personalizada de juegos:} modelo de learning to rank (LightGBM) reentrenado cada semana en Airflow. Su top 5 recoge entre 1,8 y 2,3 veces el gasto de la semana siguiente que la popularidad, sin enviar datos de jugadores al buscador.
+  \item \lead{Búsqueda agéntica con Claude:} agente con herramientas tipadas, router de juego responsable y controles contra juegos inventados. Unas 6 veces la precisión del RAG anterior en 210 tareas y un 47\,\% menos de tokens.
+  \item \lead{Calidad del dato y catálogo:} audité todos los registros del data lake con Great Expectations y encontré apuestas contadas dos veces y mensajes de Kafka perdidos; con dos compañeros, construí un catálogo de más de 20.000 juegos que cubre el 98\,\% de los ingresos.
 \end{itemize}
 \vspace{6pt}
 \entry{Prácticas en ciencia de datos}{jul -- ago 2024}{AIR Institute}{España}
@@ -101,13 +100,16 @@ Científico de datos que lleva modelos de la definición del problema a servicio
 \project{CalorIA: calorías a partir de una foto}{https://github.com/hepejav/CalorIA}{mar 2026, equipo de 2}
   {Un modelo de visión y lenguaje (Qwen2-VL) reconoce alimentos y raciones en la foto de un plato; las calorías salen del USDA.}
   {Python, Hugging Face}
+\project{¿Sube la formación laboral los ingresos?}{https://github.com/hepejav/An-lisis-de-los-datos-de-Lalonde-1986-y-Dehejia-y-Wahba-1999-}{feb 2026}
+  {Análisis causal de los datos de Lalonde con propensity score, trimming y regresión ajustada. Efecto estimado de unos +2.200 USD en los ingresos de 1978.}
+  {R, inferencia causal}
 
 % ---------- herramientas ----------
 \sectionhead{Herramientas}
-\skill{Programación}{Python, SQL, R, Java}
+\skill{Programación}{Python, SQL, R}
 \skill{Modelado}{LightGBM, scikit-learn, supervivencia, learning to rank, SHAP, Optuna, PyTorch}
-\skill{LLMs}{Claude API (herramientas, agentes), LangChain, Hugging Face}
+\skill{Agentes}{Claude Code, Codex}
 \skill{Datos y MLOps}{DuckDB, ClickHouse, Great Expectations, Airflow, MLflow, FastAPI, Docker, AWS, Vespa}
-\skill{Idiomas}{Español (nativo), inglés (B1+, nivel profesional)}
+\skill{Idiomas}{Español (nativo), inglés (B1+, certificado oficial)}
 
 \end{document}

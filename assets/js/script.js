@@ -41,7 +41,7 @@ const es = {
   "p.aed.d": "Análisis exploratorio de la actividad y el paro en España por sexo y grupo de edad desde 2006, con gráficos animados que muestran cómo cambia la brecha con el tiempo.",
 
   "exp.title": "Experiencia",
-  "exp.w.when": "ago 2026 – hoy",
+  "exp.w.when": "ago 2026 – feb 2027",
   "exp.w.org": "Whizdom.ai, en remoto",
   "exp.w.1": "Modelo de ranking personalizado (LightGBM) para el buscador de juegos. En test temporal, su top 5 recoge entre 1,8 y 2,3 veces más gasto de la semana siguiente que ordenar por popularidad, y las puntuaciones llegan al motor de búsqueda sin ningún identificador de jugador.",
   "exp.w.2": "Búsqueda agéntica en la que un LLM (Claude) elige entre herramientas tipadas, con un router de políticas de juego responsable y un guard contra juegos inventados. Unas seis veces más precisión que la búsqueda RAG anterior y casi la mitad de tokens por consulta tras optimizarla.",
