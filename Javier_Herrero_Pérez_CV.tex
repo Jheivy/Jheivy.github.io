@@ -43,7 +43,7 @@
   {\color{muted}\small #5}\par\vspace{5pt}}
 
 % label, items
-\newcommand{\skill}[2]{\makebox[3.7cm][l]{\color{muted}#1}#2\par\vspace{1pt}}
+\newcommand{\skill}[2]{\hangindent=3.7cm\hangafter=1\makebox[3.7cm][l]{\color{muted}#1}#2\par\vspace{1pt}}
 
 \setlist[itemize]{leftmargin=11pt, itemsep=1pt, topsep=2pt, parsep=0pt,
   label={\color{muted}\raisebox{0.15ex}{\scriptsize\textbullet}}}
@@ -71,8 +71,9 @@ Data scientist with a degree in Physics. I work at Whizdom.ai and I am completin
 \sectionhead{Experience}
 \entry{AI Researcher \& Developer}{Aug 2026 -- present}{Whizdom.ai}{Remote}
 \begin{itemize}
-  \item Research and development of machine learning models for an iGaming analytics product, from data preparation to production.
-  \item Large-scale data and a reproducible MLOps workflow: Python, SQL, experiment tracking, containers.
+  \item Personalised learning-to-rank model (LightGBM) for game search: on temporal test splits, its top 5 captures 1.8 to 2.3 times more of next-week spend than ranking by popularity. Scores reach the Vespa search engine without any player identifier.
+  \item Agentic search where an LLM (Claude) chooses among typed tools, with a responsible gambling policy router and a guard against invented games: about six times the accuracy of the previous RAG search, and almost half the tokens per query after optimisation. Evaluated with pre-registered acceptance gates, a safety test set and simulated player conversations.
+  \item Daily scoring and weekly retraining in Airflow, with data checks, a quality gate, rollback and MLflow tracking, designed for GDPR compliance.
 \end{itemize}
 \vspace{6pt}
 \entry{Data Science Intern}{Jul -- Aug 2024}{AIR Institute}{Spain}
@@ -97,19 +98,13 @@ Data scientist with a degree in Physics. I work at Whizdom.ai and I am completin
 \project{Does job training raise earnings?}{https://github.com/hepejav/An-lisis-de-los-datos-de-Lalonde-1986-y-Dehejia-y-Wahba-1999-}{Feb 2026}
   {Causal analysis of the Lalonde data: propensity scores and trimming to restore overlap, then adjusted regression. Estimated effect of about +2,200 USD on 1978 earnings.}
   {R, causal inference}
-\project{Telecom customer churn}{https://github.com/hepejav/Telco_Customer_Chrun}{Jan 2026}
-  {Churn classifier with billing anomaly features from regression residuals and a voting ensemble with a tuned threshold. AUC 0.85.}
-  {Python, XGBoost, LightGBM, scikit-learn}
-\project{Portfolio optimisation with AutoARIMA}{https://github.com/Jheivy/Portfolio-Optimization-ARIMA-LogUtility}{Jan 2026}
-  {One step ahead forecasts without look ahead bias feed mean variance and log utility portfolios. Top grade.}
-  {R, forecast, quadprog}
 
 % ---------- skills ----------
 \sectionhead{Skills}
-\skill{Programming}{Python, SQL, R}
-\skill{Modelling}{scikit-learn, LightGBM, XGBoost, SHAP, survival analysis, causal inference}
-\skill{Deep learning, NLP}{PyTorch, TensorFlow, Hugging Face, LangChain}
-\skill{Data and MLOps}{DuckDB, AWS S3, MLflow, Docker, FastAPI, Git}
+\skill{Programming}{Python, SQL, R, Java}
+\skill{Modelling}{scikit-learn, LightGBM, XGBoost, SHAP, learning to rank, survival analysis, causal inference}
+\skill{LLMs, deep learning}{Claude API (tool use, agents), LangChain, Hugging Face, PyTorch, TensorFlow}
+\skill{Data and MLOps}{Airflow, MLflow, ONNX, Vespa, DuckDB, AWS (S3, DynamoDB), Docker, Git, Claude Code}
 \skill{Languages}{Spanish (native), English (B1+, working proficiency)}
 
 \end{document}

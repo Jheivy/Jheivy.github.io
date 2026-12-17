@@ -43,7 +43,7 @@
   {\color{muted}\small #5}\par\vspace{5pt}}
 
 % label, items
-\newcommand{\skill}[2]{\makebox[3.7cm][l]{\color{muted}#1}#2\par\vspace{1pt}}
+\newcommand{\skill}[2]{\hangindent=3.7cm\hangafter=1\makebox[3.7cm][l]{\color{muted}#1}#2\par\vspace{1pt}}
 
 \setlist[itemize]{leftmargin=11pt, itemsep=1pt, topsep=2pt, parsep=0pt,
   label={\color{muted}\raisebox{0.15ex}{\scriptsize\textbullet}}}
@@ -71,8 +71,9 @@ Científico de datos con formación en Física. Trabajo en Whizdom.ai y estoy te
 \sectionhead{Experiencia}
 \entry{AI Researcher \& Developer}{ago 2026 -- actualidad}{Whizdom.ai}{En remoto}
 \begin{itemize}
-  \item Investigación y desarrollo de modelos de machine learning para un producto de analítica de iGaming, desde la preparación de los datos hasta producción.
-  \item Datos a gran escala y MLOps reproducible: Python, SQL, seguimiento de experimentos, contenedores.
+  \item Modelo de ranking personalizado (LightGBM, learning to rank) para el buscador de juegos: en test temporal, su top 5 recoge entre 1,8 y 2,3 veces más gasto de la semana siguiente que ordenar por popularidad. Las puntuaciones llegan al motor Vespa sin ningún identificador de jugador.
+  \item Búsqueda agéntica en la que un LLM (Claude) elige entre herramientas tipadas, con un router de políticas de juego responsable y un guard contra juegos inventados: unas seis veces más precisión que la búsqueda RAG anterior y casi la mitad de tokens por consulta tras optimizarla. Evaluada con gates prerregistrados, pruebas de seguridad y conversaciones simuladas.
+  \item Puntuación diaria y reentrenamiento semanal en Airflow, con comprobaciones de datos, puerta de calidad, reversión y MLflow, y un diseño pensado para cumplir el RGPD.
 \end{itemize}
 \vspace{6pt}
 \entry{Prácticas en ciencia de datos}{jul -- ago 2024}{AIR Institute}{España}
@@ -97,19 +98,13 @@ Científico de datos con formación en Física. Trabajo en Whizdom.ai y estoy te
 \project{¿Sube la formación laboral los ingresos?}{https://github.com/hepejav/An-lisis-de-los-datos-de-Lalonde-1986-y-Dehejia-y-Wahba-1999-}{feb 2026}
   {Análisis causal de los datos de Lalonde con propensity score, trimming y regresión ajustada. Efecto estimado de unos +2.200 USD en los ingresos de 1978.}
   {R, inferencia causal}
-\project{Abandono de clientes de telecomunicaciones}{https://github.com/hepejav/Telco_Customer_Chrun}{ene 2026}
-  {Clasificador de abandono con variables de anomalías de facturación y un ensemble por votación con umbral ajustado. AUC de 0,85.}
-  {Python, XGBoost, LightGBM, scikit-learn}
-\project{Optimización de carteras con AutoARIMA}{https://github.com/Jheivy/Portfolio-Optimization-ARIMA-LogUtility}{ene 2026}
-  {Predicciones a un paso sin sesgo de anticipación para carteras de media-varianza y utilidad logarítmica. Máxima nota.}
-  {R, forecast, quadprog}
 
 % ---------- herramientas ----------
 \sectionhead{Herramientas}
-\skill{Programación}{Python, SQL, R}
-\skill{Modelado}{scikit-learn, LightGBM, XGBoost, SHAP, análisis de supervivencia, inferencia causal}
-\skill{Deep learning, NLP}{PyTorch, TensorFlow, Hugging Face, LangChain}
-\skill{Datos y MLOps}{DuckDB, AWS S3, MLflow, Docker, FastAPI, Git}
+\skill{Programación}{Python, SQL, R, Java}
+\skill{Modelado}{scikit-learn, LightGBM, XGBoost, SHAP, learning to rank, análisis de supervivencia, inferencia causal}
+\skill{LLMs, deep learning}{Claude API (herramientas, agentes), LangChain, Hugging Face, PyTorch, TensorFlow}
+\skill{Datos y MLOps}{Airflow, MLflow, ONNX, Vespa, DuckDB, AWS (S3, DynamoDB), Docker, Git, Claude Code}
 \skill{Idiomas}{Español (nativo), inglés (B1+, nivel profesional)}
 
 \end{document}
