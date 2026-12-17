@@ -1,7 +1,7 @@
 \documentclass[a4paper,10pt]{article}
 
 % ---------- layout and fonts ----------
-\usepackage[a4paper,left=1.7cm,right=1.7cm,top=1.3cm,bottom=1.2cm]{geometry}
+\usepackage[a4paper,left=1.5cm,right=1.5cm,top=1.3cm,bottom=1.2cm]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[sfdefault]{plex-sans}
 \usepackage[spanish,es-noshorthands,es-nodecimaldot]{babel}
@@ -39,8 +39,13 @@
 % title, link, date and context, description, tools
 \newcommand{\project}[5]{%
   {\bfseries\href{#2}{#1}}\hfill{\color{muted}#3}\par
-  #4\par
-  {\color{muted}\small #5}\par\vspace{5pt}}
+  #4 {\color{muted}\small (#5)}\par\vspace{5pt}}
+
+% degree, institution and details, dates
+\newcommand{\edu}[3]{{\bfseries #1}{\color{muted}, #2}\hfill{\color{muted}#3}\par\vspace{2pt}}
+
+% bold lead-in for a bullet
+\newcommand{\lead}[1]{{\bfseries #1}}
 
 % label, items
 \newcommand{\skill}[2]{\hangindent=3.7cm\hangafter=1\makebox[3.7cm][l]{\color{muted}#1}#2\par\vspace{1pt}}
@@ -57,7 +62,7 @@
 \vspace{6pt}
 {\small
 Salamanca, España\quad
-656\,181\,225\quad
++34\,656\,181\,225\quad
 \href{mailto:jherrerop88@gmail.com}{jherrerop88@gmail.com}\quad
 \href{https://www.linkedin.com/in/javier-herrero-p\%C3\%A9rez-ba672b271/}{\color{accent}LinkedIn}\quad
 \href{https://github.com/Jheivy}{\color{accent}github.com/Jheivy}\quad
@@ -65,46 +70,44 @@ Salamanca, España\quad
 
 % ---------- perfil ----------
 \sectionhead{Perfil}
-Científico de datos con formación en Física. Trabajo en Whizdom.ai y estoy terminando el Máster en Ciencia de Datos de la Universidad de Valencia, a falta del TFM. Me interesan el machine learning en producción, la inferencia causal y los modelos de lenguaje.
+Científico de datos que lleva modelos de la definición del problema a servicios probados: churn, learning to rank y agentes con LLM. Audito los datos antes de confiar en un modelo. Graduado en Física, terminando el Máster.
 
 % ---------- experiencia ----------
 \sectionhead{Experiencia}
-\entry{AI Researcher \& Developer}{ago 2026 -- actualidad}{Whizdom.ai}{En remoto}
-\begin{itemize}
-  \item Modelo de ranking personalizado (LightGBM, learning to rank) para el buscador de juegos: en test temporal, su top 5 recoge entre 1,8 y 2,3 veces más gasto de la semana siguiente que ordenar por popularidad. Las puntuaciones llegan al motor Vespa sin ningún identificador de jugador.
-  \item Búsqueda agéntica en la que un LLM (Claude) elige entre herramientas tipadas, con un router de políticas de juego responsable y un guard contra juegos inventados: unas seis veces más precisión que la búsqueda RAG anterior y casi la mitad de tokens por consulta tras optimizarla. Evaluada con gates prerregistrados, pruebas de seguridad y conversaciones simuladas.
-  \item Puntuación diaria y reentrenamiento semanal en Airflow, con comprobaciones de datos, puerta de calidad, reversión y MLflow, y un diseño pensado para cumplir el RGPD.
+\entry{AI Researcher \& Developer}{ago 2026 -- actualidad}{Whizdom.ai, IA para iGaming}{En remoto, Chipre}
+\begin{itemize}[itemsep=1pt]
+  \item \lead{Predicción de churn.} El riesgo se ordenaba con una regla fija basada sobre todo en la recencia. Definí el churn como 60 días sin actividad a partir de curvas de supervivencia, construí variables sin fugas de información y modelos LightGBM y Cox calibrados, servidos con una API en FastAPI y validados con un backtest de 11 meses en cinco marcas. AUC 0,10 a 0,12 puntos sobre la recencia en cada marca y mejor en todos los meses; con los mismos 1.000 contactos al mes se alcanza de 3 a 7 veces más ingreso en riesgo que la recencia.
+  \item \lead{Búsqueda personalizada de juegos.} Todos los jugadores veían los mismos juegos, ordenados por las apuestas de la última semana. Construí un modelo de learning to rank con LightGBM, con puntuación diaria y reentrenamiento semanal en Airflow; un modelo nuevo solo sustituye al actual si supera controles fijados de antemano, con reversión. Su top 5 recoge entre 1,8 y 2,3 veces el gasto de la semana siguiente que la popularidad, y ningún identificador de jugador llega al buscador (RGPD).
+  \item \lead{Búsqueda agéntica con Claude.} La búsqueda RAG anterior buscaba por palabras clave y no podía filtrar. Construí un agente que elige herramientas tipadas mientras el código lanza las consultas, un router que responde sin el modelo a preguntas sobre menores y juego responsable, y un control que descarta los juegos que no devuelve ninguna herramienta. En 210 tareas calificadas por código con criterios fijados de antemano, alcanzó unas 6 veces la precisión del RAG, y pasar las respuestas personales al código redujo un 47\,\% los tokens por tarea. Ningún dato de jugador se filtró en 192 conversaciones simuladas.
+  \item \lead{Calidad del dato.} Para confiar en los modelos, validé todos los registros del data lake con 30 suites de Great Expectations y cuadré los conteos entre capas. Encontré apuestas contadas dos veces, mensajes de Kafka duplicados y perdidos y señales incoherentes; avisé al equipo de datos y recalculé las variables afectadas.
+  \item \lead{Catálogo de juegos.} A muchos juegos les faltaban tema, RTP o volatilidad. Con dos compañeros, unifiqué más de 20.000 juegos de fuentes públicas e internas en un modelo relacional de 34 tablas que conserva la fuente de cada valor, priorizando los que suman el 99\,\% de los ingresos; las páginas de juego cubren el 98\,\%.
 \end{itemize}
 \vspace{6pt}
 \entry{Prácticas en ciencia de datos}{jul -- ago 2024}{AIR Institute}{España}
 \begin{itemize}
-  \item Proyectos de machine learning aplicado sobre datos de sensores ambientales y transcripciones de entrevistas: clasificación, NLP y explicabilidad de modelos.
+  \item Machine learning sobre datos de sensores y transcripciones de entrevistas: clasificación, NLP y explicabilidad.
 \end{itemize}
 
 % ---------- formación ----------
 \sectionhead{Formación}
-\entry{Máster en Ciencia de Datos}{sept 2025 -- actualidad}{Universidad de Valencia, nota media 8,86/10, TFM en curso}{España}
-\vspace{4pt}
-\entry{Grado en Física}{sept 2021 -- jul 2025}{Universidad de Salamanca, nota media 7,25/10}{España}
+\edu{Máster en Ciencia de Datos}{Universidad de Valencia, 8,86/10, TFM en curso}{sept 2025 -- actualidad}
+\edu{Grado en Física}{Universidad de Salamanca}{sept 2021 -- jul 2025}
 
 % ---------- proyectos ----------
 \sectionhead{Proyectos destacados}
 \project{Clickbait en la prensa española}{https://github.com/hepejav/ProyectoNLP}{may 2026, equipo de 7}
-  {Comparamos titulares con el texto de la noticia en nueve medios españoles con embeddings y modelos de temas, y construimos un agente con LangChain que extrae y etiqueta titulares nuevos.}
-  {Python, Transformers, LangChain, UMAP}
+  {Comparamos titulares y noticias de nueve medios con embeddings y modelos de temas; un agente de LangChain descarga y etiqueta titulares nuevos.}
+  {Python, Transformers, LangChain}
 \project{CalorIA: calorías a partir de una foto}{https://github.com/hepejav/CalorIA}{mar 2026, equipo de 2}
-  {Un modelo de visión y lenguaje (Qwen2-VL) identifica alimentos y cantidades en la foto de un plato; los nutrientes salen de la base de datos del USDA y se comparan con el objetivo diario.}
-  {Python, Hugging Face, LLMs}
-\project{¿Sube la formación laboral los ingresos?}{https://github.com/hepejav/An-lisis-de-los-datos-de-Lalonde-1986-y-Dehejia-y-Wahba-1999-}{feb 2026}
-  {Análisis causal de los datos de Lalonde con propensity score, trimming y regresión ajustada. Efecto estimado de unos +2.200 USD en los ingresos de 1978.}
-  {R, inferencia causal}
+  {Un modelo de visión y lenguaje (Qwen2-VL) reconoce alimentos y raciones en la foto de un plato; las calorías salen del USDA.}
+  {Python, Hugging Face}
 
 % ---------- herramientas ----------
 \sectionhead{Herramientas}
 \skill{Programación}{Python, SQL, R, Java}
-\skill{Modelado}{scikit-learn, LightGBM, XGBoost, SHAP, learning to rank, análisis de supervivencia, inferencia causal}
-\skill{LLMs, deep learning}{Claude API (herramientas, agentes), LangChain, Hugging Face, PyTorch, TensorFlow}
-\skill{Datos y MLOps}{Airflow, MLflow, ONNX, Vespa, DuckDB, AWS (S3, DynamoDB), Docker, Git, Claude Code}
+\skill{Modelado}{LightGBM, scikit-learn, supervivencia, learning to rank, SHAP, Optuna, PyTorch}
+\skill{LLMs}{Claude API (herramientas, agentes), LangChain, Hugging Face}
+\skill{Datos y MLOps}{DuckDB, ClickHouse, Great Expectations, Airflow, MLflow, FastAPI, Docker, AWS, Vespa}
 \skill{Idiomas}{Español (nativo), inglés (B1+, nivel profesional)}
 
 \end{document}
