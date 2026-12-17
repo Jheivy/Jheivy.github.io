@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/css/style.css?v=5">
+  <link rel="stylesheet" href="./assets/css/style.css?v=6">
 </head>
 
 <body>
@@ -150,7 +150,11 @@
           <div>
             <h3>AI Researcher &amp; Developer</h3>
             <p class="org" data-i18n="exp.w.org">Whizdom.ai, remote</p>
-            <p class="summary" data-i18n="exp.w.summary">Research and development of machine learning models for an iGaming analytics product, from data preparation to production.</p>
+            <ul class="points">
+              <li data-i18n="exp.w.1">Personalised learning-to-rank model (LightGBM) for game search. On temporal test splits, its top 5 captures 1.8 to 2.3 times more of next-week spend than ranking by popularity, and scores reach the search engine without any player identifier.</li>
+              <li data-i18n="exp.w.2">Agentic search where an LLM (Claude) chooses among typed tools, with a responsible gambling policy router and a guard against invented games. About six times the accuracy of the previous RAG search, with almost half the tokens per query after optimisation.</li>
+              <li data-i18n="exp.w.3">Daily scoring and weekly retraining in Airflow, with data checks, a quality gate, rollback and MLflow tracking, designed for GDPR compliance.</li>
+            </ul>
           </div>
         </div>
 
@@ -208,7 +212,7 @@
 
   </div>
 
-  <script src="./assets/js/script.js?v=5"></script>
+  <script src="./assets/js/script.js?v=6"></script>
 </body>
 
 </html>
