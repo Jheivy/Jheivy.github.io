@@ -7,7 +7,7 @@ const es = {
   "title": "Javier Herrero Pérez, científico de datos",
   "tagline": "Científico de datos en Whizdom.ai, físico de formación.",
   "location": "Salamanca, España",
-  "lede": "Físico reconvertido en científico de datos. Trabajo en Whizdom.ai y estoy terminando el Máster en Ciencia de Datos de la Universidad de Valencia.",
+  "lede": "Científico de datos con formación en Física y un enfoque práctico: uso el machine learning, los agentes y la ingeniería de datos para resolver problemas reales con impacto en la industria. He llevado modelos de churn, sistemas de recomendación y agentes con LLM desde la definición del problema y la calidad del dato hasta servicios probados, evaluados siempre frente a una referencia sencilla. Terminando el Máster en Ciencia de Datos y buscando seguir construyendo productos con modelos de lenguaje y sistemas agénticos.",
   "cv": "CV (PDF)",
 
   "proj.title": "Proyectos",
@@ -42,10 +42,10 @@ const es = {
 
   "exp.title": "Experiencia",
   "exp.w.when": "ago 2026 – feb 2027",
-  "exp.w.org": "Whizdom.ai, en remoto",
-  "exp.w.1": "Modelo de ranking personalizado (LightGBM) para el buscador de juegos. En test temporal, su top 5 recoge entre 1,8 y 2,3 veces más gasto de la semana siguiente que ordenar por popularidad, y las puntuaciones llegan al motor de búsqueda sin ningún identificador de jugador.",
-  "exp.w.2": "Búsqueda agéntica en la que un LLM (Claude) elige entre herramientas tipadas, con un router de políticas de juego responsable y un guard contra juegos inventados. Unas seis veces más precisión que la búsqueda RAG anterior y casi la mitad de tokens por consulta tras optimizarla.",
-  "exp.w.3": "Puntuación diaria y reentrenamiento semanal en Airflow, con comprobaciones de datos, puerta de calidad, reversión y MLflow, y un diseño pensado para cumplir el RGPD.",
+  "exp.w.org": "Whizdom.ai, en remoto, Chipre",
+  "exp.w.1": "<strong>Predicción de churn:</strong> mejoré la predicción de churn en AUC&#8209;ROC +0,10 a 0,12, aumentando la captación de jugadores de alto valor.",
+  "exp.w.2": "<strong>Calidad del dato y catálogo:</strong> detecté y solucioné problemas en datos de producción y participé en la creación y construcción de un catálogo de datos para el equipo.",
+  "exp.w.3": "<strong>Búsqueda personalizada de juegos:</strong> mejoré el sistema de recomendaciones personales entre 1,8 y 2,3 veces, proponiendo arquitecturas para cumplir el RGPD.",
   "exp.a.when": "jul – ago 2024",
   "exp.a.role": "Prácticas en ciencia de datos",
   "exp.a.org": "AIR Institute, España",
@@ -54,19 +54,22 @@ const es = {
   "edu.title": "Formación",
   "edu.msc.when": "sept 2025 – hoy",
   "edu.msc": "Máster en Ciencia de Datos",
-  "edu.msc.org": "Universidad de Valencia, nota media 8,86/10, TFM en curso",
+  "edu.msc.org": "Universidad de Valencia",
   "edu.bsc": "Grado en Física",
-  "edu.bsc.org": "Universidad de Salamanca, nota media 7,25/10",
+  "edu.bsc.org": "Universidad de Salamanca",
 
   "skills.title": "Herramientas",
   "skills.prog": "Programación",
-  "skills.ml": "Modelado",
-  "skills.ml.d": "scikit-learn, LightGBM, XGBoost, SHAP, análisis de supervivencia, inferencia causal",
-  "skills.dl": "Deep learning, NLP",
-  "skills.data": "Datos y MLOps",
+  "skills.data": "Datos",
   "skills.lang": "Idiomas",
-  "skills.lang.d": "Español (nativo), inglés (B1+, nivel profesional)",
+  "skills.lang.d": "Español (nativo), inglés (B1+, certificado oficial)",
 
+  "exp.w.4": "<strong>Búsqueda agéntica:</strong> agente con herramientas tipadas, router de juego responsable y controles contra juegos inventados. Unas 6 veces la precisión del modelo anterior y un 47 % menos de tokens.",
+  "skills.meth": "Métodos",
+  "skills.meth.d": "análisis de supervivencia, learning to rank, inferencia causal, validación temporal",
+  "skills.llm": "LLMs y agentes",
+  "skills.dev": "Desarrollo",
+  "skills.dev.d": "Git y GitHub, pytest, uv, Make, Linux",
   "footer": "Actualizado en noviembre de 2026."
 };
 

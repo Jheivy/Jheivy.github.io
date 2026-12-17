@@ -138,6 +138,7 @@ h2 {
 .entry + .entry { margin-top: 32px; }
 
 .when {
+  white-space: nowrap;
   font-family: var(--mono);
   font-size: 13px;
   color: var(--faint);
@@ -278,11 +279,11 @@ footer {
 @media (min-width: 640px) {
   .page { padding-top: 72px; }
 
-  .entry { grid-template-columns: 140px 1fr; }
+  .entry { grid-template-columns: 160px 1fr; }
 
   .cards { grid-template-columns: 1fr 1fr; }
 
-  .skills { grid-template-columns: 140px 1fr; }
+  .skills { grid-template-columns: 160px 1fr; }
 
   .skills dd + dt { margin-top: 0; }
 

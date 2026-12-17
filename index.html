@@ -18,13 +18,13 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="./assets/images/favicon-32.png" sizes="32x32" type="image/png">
-  <link rel="apple-touch-icon" href="./assets/images/apple-touch-icon.png">
+  <link rel="icon" href="./assets/images/favicon.svg?v=8" type="image/svg+xml">
+  <link rel="icon" href="./assets/images/favicon-32.png?v=8" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="./assets/images/apple-touch-icon.png?v=8">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/css/style.css?v=7">
+  <link rel="stylesheet" href="./assets/css/style.css?v=9">
 </head>
 
 <body>
@@ -46,7 +46,7 @@
       </div>
 
       <!-- Javier: write your own introduction here, and its Spanish version in assets/js/script.js (key "lede"). -->
-      <p class="lede" data-i18n="lede">Physicist turned data scientist. I work at Whizdom.ai and I'm finishing my Master's in Data Science at the University of Valencia.</p>
+      <p class="lede" data-i18n="lede">Data scientist with a Physics background and a practical approach: I use machine learning, agents and data engineering to solve real problems with impact in industry. I have taken churn models, recommendation systems and LLM agents from the problem definition and data quality to tested services, always evaluated against a simple baseline. Finishing an MSc in Data Science and looking to keep building products with language models and agentic systems.</p>
 
       <p class="links">
         <a href="mailto:jherrerop88@gmail.com">Email</a>
@@ -151,11 +151,12 @@
           <p class="when" data-i18n="exp.w.when">Aug 2026 – Feb 2027</p>
           <div>
             <h3>AI Researcher &amp; Developer</h3>
-            <p class="org" data-i18n="exp.w.org">Whizdom.ai, remote</p>
+            <p class="org" data-i18n="exp.w.org">Whizdom.ai, remote, Cyprus</p>
             <ul class="points">
-              <li data-i18n="exp.w.1">Personalised learning-to-rank model (LightGBM) for game search. On temporal test splits, its top 5 captures 1.8 to 2.3 times more of next-week spend than ranking by popularity, and scores reach the search engine without any player identifier.</li>
-              <li data-i18n="exp.w.2">Agentic search where an LLM (Claude) chooses among typed tools, with a responsible gambling policy router and a guard against invented games. About six times the accuracy of the previous RAG search, with almost half the tokens per query after optimisation.</li>
-              <li data-i18n="exp.w.3">Daily scoring and weekly retraining in Airflow, with data checks, a quality gate, rollback and MLflow tracking, designed for GDPR compliance.</li>
+              <li data-i18n="exp.w.1"><strong>Churn prediction:</strong> improved churn prediction by +0.10 to 0.12 AUC&#8209;ROC, increasing the capture of high-value players.</li>
+              <li data-i18n="exp.w.2"><strong>Data quality and catalogue:</strong> detected and fixed issues in production data and took part in designing and building a data catalogue for the team.</li>
+              <li data-i18n="exp.w.3"><strong>Personalised game search:</strong> improved the personalised recommendation system by 1.8 to 2.3 times, proposing architectures that comply with GDPR.</li>
+              <li data-i18n="exp.w.4"><strong>Agentic search:</strong> agent with typed tools, a responsible gambling router and checks against invented games. About 6 times the accuracy of the previous model and 47% fewer tokens.</li>
             </ul>
           </div>
         </div>
@@ -177,7 +178,7 @@
           <p class="when" data-i18n="edu.msc.when">Sep 2025 – now</p>
           <div>
             <h3 data-i18n="edu.msc">Master's in Data Science</h3>
-            <p class="org" data-i18n="edu.msc.org">University of Valencia, GPA 8.86/10, thesis in progress</p>
+            <p class="org" data-i18n="edu.msc.org">University of Valencia</p>
           </div>
         </div>
 
@@ -185,7 +186,7 @@
           <p class="when">2021 – 2025</p>
           <div>
             <h3 data-i18n="edu.bsc">Bachelor's in Physics</h3>
-            <p class="org" data-i18n="edu.bsc.org">University of Salamanca, GPA 7.25/10</p>
+            <p class="org" data-i18n="edu.bsc.org">University of Salamanca</p>
           </div>
         </div>
       </section>
@@ -195,14 +196,20 @@
         <dl class="skills">
           <dt data-i18n="skills.prog">Programming</dt>
           <dd>Python, SQL, R</dd>
-          <dt data-i18n="skills.ml">Modelling</dt>
-          <dd data-i18n="skills.ml.d">scikit-learn, LightGBM, XGBoost, SHAP, survival analysis, causal inference</dd>
-          <dt data-i18n="skills.dl">Deep learning, NLP</dt>
-          <dd>PyTorch, TensorFlow, Hugging Face, LangChain</dd>
-          <dt data-i18n="skills.data">Data and MLOps</dt>
-          <dd>DuckDB, AWS S3, MLflow, Docker, FastAPI, Git</dd>
+          <dt>Machine learning</dt>
+          <dd>scikit-learn, LightGBM, XGBoost, PyTorch, TensorFlow, SHAP, Optuna</dd>
+          <dt data-i18n="skills.meth">Methods</dt>
+          <dd data-i18n="skills.meth.d">survival analysis, learning to rank, causal inference, temporal validation</dd>
+          <dt data-i18n="skills.llm">LLMs and agents</dt>
+          <dd>Claude API, LangChain, Hugging Face, Claude Code, Codex</dd>
+          <dt data-i18n="skills.data">Data</dt>
+          <dd>pandas, DuckDB, ClickHouse, AWS (S3, DynamoDB), Great Expectations</dd>
+          <dt>MLOps</dt>
+          <dd>Airflow, MLflow, FastAPI, Docker, Terraform, Vespa</dd>
+          <dt data-i18n="skills.dev">Development</dt>
+          <dd data-i18n="skills.dev.d">Git and GitHub, pytest, uv, Make, Linux</dd>
           <dt data-i18n="skills.lang">Languages</dt>
-          <dd data-i18n="skills.lang.d">Spanish (native), English (B1+, working proficiency)</dd>
+          <dd data-i18n="skills.lang.d">Spanish (native), English (B1+, official certificate)</dd>
         </dl>
       </section>
 
@@ -214,7 +221,7 @@
 
   </div>
 
-  <script src="./assets/js/script.js?v=7"></script>
+  <script src="./assets/js/script.js?v=9"></script>
 </body>
 
 </html>
